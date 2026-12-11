@@ -10,7 +10,7 @@
   --f-titulo:"Bahnschrift","Segoe UI Variable Display","Arial Narrow",system-ui,sans-serif;
   --f-texto:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --f-mono:ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;
-  --logo:url("logo.jpg"); /* logo.jpg na mesma pasta do style.css */ /*teste*/
+  --logo:url("logo.jpg"); /* logo.jpg na mesma pasta do style.css */ 
   color-scheme:dark; box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
